@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #D97706; /* amber-600 - warm saffron */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #92400E; /* amber-800 - deep terracotta */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #059669; /* emerald-600 - fresh mint */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Background Colors */
+    --color-background: #FFFBEB; /* amber-50 - warm cream */
+    --color-foreground: #1F2937; /* gray-800 - rich charcoal */
+    
+    /* Surface Colors */
+    --color-card: #FEF3C7; /* amber-100 - subtle saffron tint */
+    --color-card-foreground: #1F2937; /* gray-800 */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #1F2937; /* gray-800 */
+    
+    /* Muted Colors */
+    --color-muted: #FEF3C7; /* amber-100 */
+    --color-muted-foreground: #6B7280; /* gray-500 - balanced gray */
+    
+    /* Border and Input */
+    --color-border: #FDE68A; /* amber-200 */
+    --color-input: #FFFFFF; /* white */
+    --color-ring: #D97706; /* amber-600 */
+    
+    /* Status Colors */
+    --color-success: #10B981; /* emerald-500 - confident green */
+    --color-success-foreground: #FFFFFF; /* white */
+    --color-warning: #F59E0B; /* amber-500 - gentle amber */
+    --color-warning-foreground: #FFFFFF; /* white */
+    --color-error: #EF4444; /* red-500 - clear red */
+    --color-error-foreground: #FFFFFF; /* white */
+    --color-destructive: #EF4444; /* red-500 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Brand Specific Colors */
+    --color-brand-orange: #FF6B35; /* brand primary orange */
+    --color-brand-cinnamon: #8B4513; /* rich cinnamon brown */
+    --color-conversion-accent: #FF8C42; /* vibrant saffron */
+    --color-trust-builder: #2E8B57; /* deep mint green */
+    --color-text-secondary: #6B4423; /* medium brown */
+    --color-cta: #D2691E; /* bold burnt orange */
+    
+    /* Shadow Colors */
+    --shadow-warm: rgba(217, 119, 6, 0.1);
+    --shadow-warm-light: rgba(217, 119, 6, 0.06);
+    --shadow-brand: rgba(255, 107, 53, 0.15);
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .font-accent {
+    font-family: 'Playfair Display', serif;
+  }
+  
+  .shadow-warm {
+    box-shadow: 0 4px 6px -1px var(--shadow-warm), 0 2px 4px -1px var(--shadow-warm-light);
+  }
+  
+  .shadow-brand {
+    box-shadow: 0 4px 20px var(--shadow-brand);
+  }
+  
+  .transition-warm {
+    transition: all 300ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  
+  .transition-reveal {
+    transition: all 400ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+}
